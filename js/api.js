@@ -4,7 +4,7 @@
    ============================================================ */
 
 (function () {
-  const DEFAULT_API = 'https://qafila-backend.onrender.com';
+  const DEFAULT_API = 'https://qafila-backend-nhki.onrender.com';
 
   function store(kind) {
     try { return kind === 'local' ? window.localStorage : window.sessionStorage; }
